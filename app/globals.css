@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-blush: #DDB7AF;
+  --color-dusty-rose: #C58D84;
+  --color-ivory: #FAF7F3;
+  --color-champagne: #D7C0A4;
+  --color-charcoal: #1E1E1E;
+  --color-warm-gray: #6E6E6E;
+  --color-cream: #F5EDE8;
+
+  /* Letter Spacing */
+  --tracking-luxury: 0.15em;
+  --tracking-ultra: 0.3em;
+}
+
+@theme inline {
+  /* Fonts (reference Next.js injected CSS variables) */
+  --font-heading: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-body: var(--font-inter), Inter, system-ui, sans-serif;
+}
+
+/* Base */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAF7F3;
+  color: #1E1E1E;
+  font-family: var(--font-inter), Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F3;
+}
+::-webkit-scrollbar-thumb {
+  background: #DDB7AF;
+  border-radius: 3px;
+}
+
+/* Selection */
+::selection {
+  background: #DDB7AF;
+  color: #1E1E1E;
+}
+
+/* Heading utility */
+.heading-luxury {
+  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  font-weight: 300;
+  line-height: 1.1;
+}
+
+/* Section label */
+.label-luxury {
+  font-family: var(--font-inter), Inter, system-ui, sans-serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #C58D84;
+}
+
+/* Divider line */
+.divider-blush {
+  width: 60px;
+  height: 1px;
+  background: #DDB7AF;
+}
+
+/* Image reveal clip */
+.clip-reveal {
+  clip-path: inset(0 100% 0 0);
+}
+
+/* Masonry grid */
+.masonry-grid {
+  columns: 1;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .masonry-grid {
+    columns: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .masonry-grid {
+    columns: 3;
+  }
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1rem;
+}
